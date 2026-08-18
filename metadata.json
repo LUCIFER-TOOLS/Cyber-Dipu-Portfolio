@@ -1,0 +1,6 @@
+{
+  "name": "Developer & Designer Portfolio",
+  "description": "A modern, master-level developer and designer portfolio featuring dark/light mode, interactive project showcase, interactive skills matrix, and contact workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
